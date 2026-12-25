@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" preserveAspectRatio="xMaxYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#35534c"/><stop offset="1" stop-color="#b39864"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="#183a34"/><stop offset=".45" stop-color="#183a34" stop-opacity=".22"/><stop offset="1" stop-color="#183a34" stop-opacity="0"/></linearGradient>
+ <g id="pine"><path d="M-1 0v-10h-14l9-15-7 2 8-15-6 3 8-16-5 3 7-16 1-11 3 13 6 13-5-2 7 16-5-3 8 15-6-2 9 15H2V0z"/></g>
+ <g id="grove"><use href="#pine"/><use href="#pine" transform="translate(18 4) scale(.65 .85)"/><use href="#pine" transform="translate(36 -3) scale(.8 1.25)"/><use href="#pine" transform="translate(56 -4) scale(.6)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h700v236H0z"/>
+<circle fill="#ebc789" cx="506" cy="91" r="51"/>
+<g fill="none" stroke="#f5d9a3" opacity=".37"><circle cx="506" cy="91" r="60"/><circle cx="506" cy="91" r="74" stroke-dasharray="1 6"/><path d="M348 61h115m72 28h109M456 99h-69m127-39h81"/></g>
+<path fill="#5c766a" d="M70 161L242 83l18 4 44-23 21 10 34-13 50 49 40-28 9 5 32 27 27-12 19 9 42-33 14 5 28-28 80 32v149H70"/>
+<path fill="#b3ac89" d="M295 86l64-25 50 49-49-32-5 10-10-6-25 10 15-14zm275 12 50-43 61 33-56-20-15 14 2-10z"/>
+<path fill="#35574e" d="M100 110l98-31 40 20 26-7 59 36 27-6 19 11 12-7 64 33 80-25 31-30 31 5 31-16 82-19v162H100"/>
+<g fill="#24483e"><use href="#grove" transform="translate(298 181) scale(.65)"/><use href="#grove" transform="translate(338 184) scale(.45)"/><use href="#grove" transform="translate(547 173) scale(.55)"/><use href="#grove" transform="translate(596 171) scale(.82)"/><path d="M0 98l282 46 125 44 102-18 191-62v128H0z"/></g>
+<g fill="#132e2b"><use href="#grove" transform="translate(588 214) scale(.95 1.25)"/><use href="#grove" transform="translate(650 192) scale(1.25 1.83)"/><use href="#grove" transform="translate(152 207) scale(1.65 1.62)"/><path d="M0 146q198 15 400 90 168-20 300-80v80H0z"/></g>
+<path fill="none" stroke="#183a34" stroke-width="2" d="M394 48q8-2 13 5 6-8 16-7m-50-14q6 0 9 4 4-6 10-6m38 7q6 0 9 4 4-5 11-6"/>
+<path fill="url(#fade)" d="M0 0h700v236H0z"/>
+</svg>
