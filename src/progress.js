@@ -37,6 +37,7 @@ export function parse(raw,current=fresh()){
     if(old){
       check(['done','skip'].includes(v),id)
       if(!Object.hasOwn(byId,id)||['END','M11','M13','DEBT','M16','M17','D8','A2','B4','B6','B7'].includes(id)||repeats.includes(id)){
+        if(['A2','B4','B6','B7'].includes(id))out.defer[id]=true
         notes.push(id+' 旧状态 '+v+' 需重核（拆分、库存或重复服务）')
         continue
       }
@@ -62,7 +63,7 @@ export function parse(raw,current=fresh()){
     }
     for(const [id,v] of entries('deferred')){
       check(typeof v==='boolean',id)
-      if(Object.hasOwn(byId,id)&&!out.tasks[id])out.defer[id]=v
+      if(v&&Object.hasOwn(byId,id)&&!out.tasks[id])out.defer[id]=true
     }
     if(entries('urgent').length)notes.push('旧插队不证明任务出现，请重选标记')
     notes.push('资金与位置需重填。仅迁移明确勾选的装备，未推断掉落。')
@@ -77,7 +78,7 @@ export function parse(raw,current=fresh()){
   for(const [k,v] of entries('prefs')){
     if(old&&k==='satchel'){check(['now','later'].includes(v),k);out.prefs.bag=v==='now';continue}
     if(old&&!['horse','treasure'].includes(k))continue
-    if(old&&k==='horse'&&!['red','white'].includes(v)){out.prefs.horse='keep';notes.push('保留现有马');continue}
+    if(old&&k==='horse'&&v==='keep'){out.prefs.horse='keep';notes.push('保留现有马');continue}
     check(Object.hasOwn(out.prefs,k)&&(k==='horse'?['red','white','keep'].includes(v):typeof v==='boolean'),k)
     out.prefs[k]=v
   }
@@ -92,6 +93,7 @@ export function parse(raw,current=fresh()){
   return {out,notes,changes}
 }
 export function save(storage,next,backup){
+  if(backup)check(backup.version===8,"备份")
   if(backup)storage.setItem(key+'_backup',JSON.stringify(backup))
   storage.setItem(key,JSON.stringify(next))
 }

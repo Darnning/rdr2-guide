@@ -1,7 +1,7 @@
 import locations from '../data/locations.js'
 import sources from '../data/sources.js'
 
-const hosts=new Set(['www.shacknews.com','www.gamepressure.com','gtamapfinder.com','www.powerpyx.com','www.gtaboss.gg','guides4gamers.com','www.rdr2.org','www.gamesradar.com','www.gtabase.com','www.gamerguides.com','gamewith.net','www.youtube.com','rdr2.schwobygames.com','schwobygames.com','www.reddit.com','www.pushsquare.com','tposegaming.com','twinfinite.net','rdr2.wiki','outlawdb.com','bloxodes.com','media-rockstargames-com.akamaized.net'])
+const hosts=new Set(['gamesstarter.com','www.shacknews.com','www.gamepressure.com','gtamapfinder.com','www.powerpyx.com','www.gtaboss.gg','guides4gamers.com','www.rdr2.org','www.gamesradar.com','www.gtabase.com','www.gamerguides.com','gamewith.net','www.youtube.com','rdr2.schwobygames.com','schwobygames.com','www.reddit.com','www.pushsquare.com','tposegaming.com','twinfinite.net','rdr2.wiki','outlawdb.com','bloxodes.com','media-rockstargames-com.akamaized.net'])
 export function allowed(value){
   try{
     const u=new URL(value)
@@ -37,7 +37,7 @@ export function options(t,s){
   if(['A8','C9'].includes(t.id))ids=['rf','sf','vf','ef'].filter(k=>!s.closed[k]&&(k!=='ef'||s.tasks.M5==='done'||s.emerald))
   if(['A5','RIFLE'].includes(t.id))ids=['vg','rg','sg'].filter(k=>!s.closed[k])
   if(t.id==='FIT')ids=['stable','vs'].filter(k=>!s.closed[k])
-  if(t.id==='C8'&&s.materials.beaver!==1)ids=['red','valley']
+  if(t.id==='C8'&&!s.materials.beaver&&!s.crafted.valuables)ids=['red','valley']
   return ids.sort((a,b)=>hops(s.at,a)-hops(s.at,b))
 }
 export function stop(t,s){

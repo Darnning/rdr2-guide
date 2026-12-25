@@ -30,8 +30,8 @@ export function blocked(t,s){
   if(s.tasks[id])return {done:'已完成',auto:'已代办',missed:'已错过',skip:'已跳过'}[s.tasks[id]]
   if(done(s,'END'))return '已进章'
   if(s.defer[id])return '已暂缓'
-  if(t.goal&&g[t.goal]||id==='C3'&&g.trinket||id==='M17'&&materials(s).final||id==='D8'&&g.made)return '目标已有'
-  if(id==='C6'&&s.visible.M10&&!done(s,'M10'))return '先处理 Javier 邀请'
+  if((t.goal&&g[t.goal])||id==='C3'&&g.trinket||id==='M17'&&materials(s).final||id==='D8'&&g.made)return '目标已有'
+  if(id==='C6'&&s.visible.M10&&!s.tasks.M10)return '先处理 Javier 邀请'
   const req=t.req.filter(r=>!done(s,r))
   if(req.length)return '先完成 '+req.join('、')
   if(id==='END'){
@@ -43,6 +43,7 @@ export function blocked(t,s){
   if(['C3','C2','B2','FIT'].includes(id)&&!stable(s))return '先解锁马厩与狩猎'
   if(['C2','B2'].includes(id)&&s.prefs.horse!==(id==='C2'?'red':'white'))return '未选这匹马'
   if(treasure.includes(id)&&!s.prefs.treasure)return '未选额外寻宝'
+  if(id==='A3'&&s.cash!==null&&s.cash<5)return '买图至少需 $5'
   if(id==='A7'&&!g.challenge)return '先核对挑战解锁'
   if(id==='A8'&&!s.bars)return s.bars===null?'待填未售金条':'没有金条'
   if(id==='C9'&&!g.antler)return '先确认持有鹿角'
@@ -81,22 +82,29 @@ function rank(t,s){
   let why=t.reward
   if(id==='A1'&&s.at==='camp'&&!Object.keys(s.tasks).length&&!ledger(s))score=275
   if(id==='A1'&&(s.at!=='camp'||Object.keys(s.tasks).length||ledger(s)))score=5
-  if(id==='F01'&&!d)score=151
+  if(id==='A2'&&!stable(s)&&d<=1)score=155
+  if(id==='F01'&&!d)score=s.at==='flat'?160:151
   if(['A5','RIFLE'].includes(id)&&!d){score=id==='A5'?232:231;why='本地枪店，现金可覆盖原价'}
   if(id==='A8'){score=b.gap===0&&d?45:d>1&&b.more>0?125:190;why='先卖库存，金条未计入现金'}
   if(id==='B6'&&['lake','north'].includes(region(s.at))){score=202;why='已在北部，预算还有缺口，先拿三根'}
   if(id==='B4'&&region(s.at)==='north'&&done(s,'B6'))score=175
   if(id==='B9'&&!s.gear.travel&&s.cash+s.fund<b.build)score=42
+  if(id==='M5'&&s.bars&&d<=1)score=210
+  if(id==='A8'&&s.bars&&b.gap===0&&d===0)score=90
   if(id==='U01'&&!d)score=260
   if(id==='C9')why='鹿角还没有变成永久加成'
   if(id==='M17')why='已有材料与条件，可以直接制作'
   if(hunts.includes(id))why='只补 '+missingAt(s,id).map(a=>animals[a][0].split(' ')[0]).join('、')
   if(id==='A6'&&s.at==='camp'&&s.visible.M3)score-=10
-  if(treasure.includes(id)){score=80;why='已选寻宝，按图推进'}
+  if(treasure.includes(id)){score=id==='A3'&&!d?165:80;why='已选寻宝，按图推进'}
   if(urgent.includes(id)){
-    score=600-urgent.indexOf(id)*25
+    score=1500-urgent.indexOf(id)*150
     why=['OIL2','M11'].includes(id)?'避免油车被代办':id==='M13'?'尽早解锁手动标记':'已确认的剧情机会'
   }
+  if(id==='C6'&&d>1&&s.focus!==id)score=-1
+  if(id==='A8'&&b.gap===0&&d)score=-1
+  if(id==='D7'&&d>1&&(s.gear.saddle||s.gear.made||s.gear.gator||s.gear.sold))score=-1
+  if(id==='A1'&&score===5)score=-1
   if(s.focus===id&&!urgent.includes(id)){score=360;why='你指定的下一站'}
   return {...x,score:score-23*d,why:near+' · '+why}
 }
@@ -112,7 +120,7 @@ export function plan(state){
       .map(t=>rank(t,s)).sort((a,b)=>b.score-a.score)
     if(!choices.length)break
     const x=choices[0],id=x.taskId
-    if(n&&x.score<0)break
+    if(x.score<0)break
     route.push(x)
     used.add(id)
     const c=cost(s)
@@ -124,7 +132,7 @@ export function plan(state){
       s.gear[byId[id].goal]=true
     }
     s.at=x.finish
-    if(gold[id]||['A8','END','M3','A6','M11','OIL2','M10','PARTY','M16','SHEEP'].includes(id))break
+    if(gold[id]||['A3','A8','M5','END','M3','A6','M11','OIL2','M10','PARTY','M16','SHEEP'].includes(id))break
   }
   const visits=[start,...route.flatMap(x=>[x.start,x.finish])].map(region).filter(Boolean)
   const extras=state.prefs.near?tasks.filter(t=>t.priority==='A'&&!treasure.includes(t.id)&&!used.has(t.id)

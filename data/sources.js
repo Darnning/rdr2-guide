@@ -318,5 +318,25 @@ export default {
     "title": "GTA Boss · 选点与物品说明",
     "url": "https://www.gtaboss.gg/red-dead/map/saint-denis-trapper",
     "checkedAt": "2026-12-24"
+  },
+  "locker": {
+    "title": "GTABase · 1.20 武器储物柜",
+    "url": "https://www.gtabase.com/news/red-dead-redemption-2/title-updates/rdr2-title-update-1-20-patch-notes-red-dead-online-summer-update",
+    "checkedAt": "2026-12-24"
+  },
+  "cat": {
+    "title": "CompletionCore Gaming · 01:11 开箱片段",
+    "url": "https://www.youtube.com/watch?v=BMSdZQ3iZXA&t=71s",
+    "checkedAt": "2026-12-24"
+  },
+  "xp": {
+    "title": "GamesStarter · 经验药剂点位（单源，待核）",
+    "url": "https://gamesstarter.com/red-dead-redemption-2-where-to-find-ginseng-elixir-and-aged-pirate-rum-2026-guide/",
+    "checkedAt": "2026-12-24"
+  },
+  "spines": {
+    "title": "PowerPyx · 马车任务，前置说法有分歧",
+    "url": "https://www.powerpyx.com/red-dead-redemption-2-the-spines-of-america-walkthrough/",
+    "checkedAt": "2026-12-24"
   }
 }

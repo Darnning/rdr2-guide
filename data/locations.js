@@ -16,6 +16,10 @@ export default {
         "sourceLocationId": "16211",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#16211"
       }
+    ],
+    "aliases": [
+      "马蹄铁高地",
+      "马掌高地"
     ]
   },
   "limp": {
@@ -40,6 +44,11 @@ export default {
         "sourceLocationId": "17315",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#17315"
       }
+    ],
+    "aliases": [
+      "林帕尼",
+      "达科他河",
+      "Dakota River"
     ]
   },
   "flat": {
@@ -116,6 +125,9 @@ export default {
         "sourceLocationId": "43",
         "url": "https://guides4gamers.com/red-dead-redemption-2/quests/polite-society-valentine-style/"
       }
+    ],
+    "aliases": [
+      "瓦伦泰恩"
     ]
   },
   "vg": {
@@ -159,6 +171,10 @@ export default {
         "sourceLocationId": "17462",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#17462"
       }
+    ],
+    "aliases": [
+      "医生后室",
+      "斯科菲尔德"
     ]
   },
   "smith": {
@@ -178,6 +194,9 @@ export default {
         "sourceLocationId": "17391",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#17391"
       }
+    ],
+    "aliases": [
+      "大酒馆"
     ]
   },
   "keane": {
@@ -197,6 +216,9 @@ export default {
         "sourceLocationId": "17390",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#17390"
       }
+    ],
+    "aliases": [
+      "小酒馆"
     ]
   },
   "sheriff": {
@@ -273,6 +295,9 @@ export default {
         "sourceLocationId": "16387",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#16387"
       }
+    ],
+    "aliases": [
+      "艾玛洛牧场"
     ]
   },
   "ef": {
@@ -430,6 +455,9 @@ export default {
         "sourceLocationId": "45",
         "url": "https://guides4gamers.com/red-dead-redemption-2/quests/exit-pursued-by-a-bruised-ego/"
       }
+    ],
+    "aliases": [
+      "奥克里夫湖"
     ]
   },
   "islet": {
@@ -511,6 +539,9 @@ export default {
         "sourceLocationId": "16346",
         "url": "https://guides4gamers.com/red-dead-redemption-2/maps/world-map/#16346"
       }
+    ],
+    "aliases": [
+      "科托拉泉"
     ]
   },
   "cave": {
@@ -554,6 +585,10 @@ export default {
         "sourceLocationId": "49",
         "url": "https://guides4gamers.com/red-dead-redemption-2/quests/the-first-shall-be-last/"
       }
+    ],
+    "aliases": [
+      "西恩",
+      "肖恩"
     ]
   },
   "riggs": {
@@ -659,6 +694,10 @@ export default {
         "sourceLocationId": "27#red-chestnut-arabian",
         "url": "https://www.rdr2.org/guides/story-mode/wild-horse-locations-guide/#red-chestnut-arabian"
       }
+    ],
+    "aliases": [
+      "欧万吉拉",
+      "红马"
     ]
   },
   "white": {
@@ -678,6 +717,9 @@ export default {
         "sourceLocationId": "27#white-wild-arabian",
         "url": "https://www.rdr2.org/guides/story-mode/wild-horse-locations-guide/#white-wild-arabian"
       }
+    ],
+    "aliases": [
+      "白马"
     ]
   },
   "buck": {
@@ -697,6 +739,9 @@ export default {
         "sourceLocationId": "legendary-buck-first-clue",
         "url": "https://www.gtaboss.gg/red-dead/map/legendary-buck-first-clue"
       }
+    ],
+    "aliases": [
+      "公鹿角饰品"
     ]
   },
   "valley": {
@@ -854,6 +899,10 @@ export default {
         "sourceLocationId": "ig",
         "url": "https://rdr2.wiki/iguana-locations"
       }
+    ],
+    "aliases": [
+      "克莱蒙斯岬",
+      "Clemens Point"
     ]
   },
   "fen": {
@@ -878,6 +927,9 @@ export default {
         "sourceLocationId": "pan",
         "url": "https://twinfinite.net/guides/all-red-dead-redemption-2-panther-locations-listed/"
       }
+    ],
+    "aliases": [
+      "Catfish Jacksons"
     ]
   },
   "lag": {
@@ -991,6 +1043,25 @@ export default {
         "provider": "guide",
         "sourceLocationId": "57",
         "url": "https://guides4gamers.com/red-dead-redemption-2/quests/a-strange-kindness/"
+      }
+    ]
+  },
+  "cat": {
+    "id": "cat",
+    "zh": "布雷斯韦特庄园西侧小岛",
+    "en": "Braithwaite Manor · Cat Eye Trinket",
+    "kind": "搜索区",
+    "region": "island",
+    "hint": "在庄园西侧湖面找小岛和锁箱。与鬣蜥大岛分开，具体登陆点待核。",
+    "precision": "unverified",
+    "coords": null,
+    "coordinateSpace": null,
+    "checkedAt": "2026-12-24",
+    "links": [
+      {
+        "provider": "guide",
+        "sourceLocationId": "cat",
+        "url": "https://www.youtube.com/watch?v=BMSdZQ3iZXA&t=71s"
       }
     ]
   }

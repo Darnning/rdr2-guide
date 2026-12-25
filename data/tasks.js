@@ -21,7 +21,8 @@ export default [
     "sources": [
       "1",
       "0",
-      "pc"
+      "pc",
+      "locker"
     ],
     "goal": null,
     "marker": false,
@@ -266,7 +267,7 @@ export default [
     "title": "美国脊梁 · The Spines of America",
     "priority": "S",
     "reward": "解锁 Emerald Ranch 黑市，后续卖金条更方便。",
-    "pre": "先查猎熊、账本和翡翠牧场 Hosea 标记。部分资料还要求推进后续债务。",
+    "pre": "先查猎熊和账本，再看翡翠牧场 Hosea 标记。资料另提到 Kieran 或推进债务，以游戏为准。",
     "steps": [
       "到 Emerald Ranch 找 Hosea 与 Seamus，跟随任务完成马车活动。",
       "完成后确认 Fence 和马车销赃可用。",
@@ -287,7 +288,8 @@ export default [
     ],
     "sources": [
       "50",
-      "fence"
+      "fence",
+      "spines"
     ],
     "goal": null,
     "marker": true,
@@ -535,7 +537,8 @@ export default [
       "从 Cotorra Springs 西南找铁路桥下峡谷残骸，先认竖立车厢。",
       "沿车厢旁的坡上行，找岩缝与窄岩架，方向按图对照。",
       "看清落脚平台再助跑过断口，从上方跳进开口。",
-      "车底拿两根金条，安全离开后核对贵重物品。"
+      "车底拿两根金条，安全离开后核对贵重物品。",
+      "有攻略提到 Valerian Root 和 Aged Pirate Rum，未独立确认。看到再拿。"
     ],
     "pre": "第二章自由活动",
     "save": "到峡谷底且尚未攀爬时另存；马留在安全平地。取到金条并安全离开后另存。",
@@ -549,7 +552,8 @@ export default [
     "req": [],
     "sources": [
       "train",
-      "mapB4"
+      "mapB4",
+      "xp"
     ],
     "goal": null,
     "marker": false,
@@ -1239,7 +1243,8 @@ export default [
     "steps": [
       "在 Clemens Point 西边的 Flat Iron Lake 大岛找绿色鬣蜥。",
       "选岸边短距离渡水或找小船，勿让马游到耗尽耐力。",
-      "用 Varmint Rifle 打三星鬣蜥，剥皮后交 Pearson。"
+      "用 Varmint Rifle 打三星鬣蜥，剥皮后交 Pearson。",
+      "若见西侧沉船，可顺查陈年海盗朗姆酒 Aged Pirate Rum。单源线索，没看到就走。"
     ],
     "pre": "第二章自由活动",
     "save": "上船或骑马下水前保存；检查马匹耐力与体力。",
@@ -1254,7 +1259,8 @@ export default [
     "sources": [
       "shack",
       "ig",
-      "21"
+      "21",
+      "xp"
     ],
     "goal": null,
     "marker": false,
@@ -1573,7 +1579,7 @@ export default [
     ],
     "goal": null,
     "marker": false,
-    "required": false,
+    "required": true,
     "via": []
   },
   {
@@ -1667,5 +1673,33 @@ export default [
     "marker": true,
     "required": false,
     "via": []
+  },
+  {
+    "id": "CAT",
+    "title": "猫眼饰品 · Cat Eye Trinket",
+    "priority": "A",
+    "reward": "延长强化药剂效果，在背包确认饰品。",
+    "steps": [
+      "只在附近有船且想用强化药剂时考虑。",
+      "从 Braithwaite Manor 西侧湖岸找小岛，靠岸后查木箱。",
+      "带回 Cat Eye Trinket，不用找黑市制作。"
+    ],
+    "pre": "顺路、有安全的渡水方式，未取过。",
+    "save": "上船前另存，带了完美皮先回营。",
+    "why": "永久效果，但额外绕岛通常不值专程。",
+    "fail": "没有船、没找到或箱空就跳过。具体入口和版本未实测。",
+    "start": "cat",
+    "ends": [
+      "cat"
+    ],
+    "via": [],
+    "req": [],
+    "goal": null,
+    "marker": false,
+    "required": false,
+    "sources": [
+      "trink",
+      "cat"
+    ]
   }
 ]
