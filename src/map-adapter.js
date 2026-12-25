@@ -1,7 +1,7 @@
 import locations from '../data/locations.js'
 import sources from '../data/sources.js'
 
-const hosts=new Set(['gamesstarter.com','www.shacknews.com','www.gamepressure.com','gtamapfinder.com','www.powerpyx.com','www.gtaboss.gg','guides4gamers.com','www.rdr2.org','www.gamesradar.com','www.gtabase.com','www.gamerguides.com','gamewith.net','www.youtube.com','rdr2.schwobygames.com','schwobygames.com','www.reddit.com','www.pushsquare.com','tposegaming.com','twinfinite.net','rdr2.wiki','outlawdb.com','bloxodes.com','media-rockstargames-com.akamaized.net'])
+const hosts=new Set(['gamesstarter.com','www.shacknews.com','www.gamepressure.com','gtamapfinder.com','www.powerpyx.com','www.gtaboss.gg','guides4gamers.com','www.rdr2.org','www.gamesradar.com','www.gtabase.com','www.gamerguides.com','gamewith.net','www.youtube.com','rdr2.schwobygames.com','schwobygames.com','www.reddit.com','www.pushsquare.com','tposegaming.com','twinfinite.net','rdr2.wiki','nomorebsguides.home.blog','bloxodes.com','media-rockstargames-com.akamaized.net'])
 export function allowed(value){
   try{
     const u=new URL(value)

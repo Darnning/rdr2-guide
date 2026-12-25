@@ -513,12 +513,12 @@ export default {
     "coords": null,
     "coordinateSpace": null,
     "checkedAt": "2026-12-24",
-    "hint": "先从竖立车厢侧面的坡道找狭缝，路线依视角变化，未核验独立入口点。",
+    "hint": "备选上方路线从铁路隧道东口开始。对照 Ashley Baker 第二张照片，找铁轨旁上坡；没有独立攀爬口标记。",
     "links": [
       {
         "provider": "guide",
         "sourceLocationId": "train",
-        "url": "https://tposegaming.com/train-wreck-gold-bars-rdr2/"
+        "url": "https://nomorebsguides.home.blog/2019/01/19/rdr2-train-wreck-gold/"
       }
     ]
   },

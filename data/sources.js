@@ -205,8 +205,8 @@ export default {
     "checkedAt": "2026-12-24"
   },
   "train": {
-    "title": "TPose · 攀爬分步图（可能遇验证页）",
-    "url": "https://tposegaming.com/train-wreck-gold-bars-rdr2/",
+    "title": "Ashley Baker · 东侧隧道口与岩架实图",
+    "url": "https://nomorebsguides.home.blog/2019/01/19/rdr2-train-wreck-gold/",
     "checkedAt": "2026-12-24"
   },
   "limp": {
@@ -225,8 +225,8 @@ export default {
     "checkedAt": "2026-12-24"
   },
   "end": {
-    "title": "OutlawDB · 章末条件分歧",
-    "url": "https://outlawdb.com/en/rdr2/missions/a-strange-kindness",
+    "title": "社区讨论 · 救援与后续任务的分歧",
+    "url": "https://www.reddit.com/r/reddeadredemption/comments/kp5tcb/how_long_can_i_put_off_micahs_jail_rescue_mission/",
     "checkedAt": "2026-12-24"
   },
   "hunting": {

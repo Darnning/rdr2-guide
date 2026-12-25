@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+rdr2*v*_progress*.json
+rdr2-v8-progress*.json
